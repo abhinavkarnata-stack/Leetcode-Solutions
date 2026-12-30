@@ -1,11 +1,6 @@
 class Solution:
     def reverseString(self, s: list[str]) -> None:
-        left = 0
-        right = len(s) - 1
+        s.reverse()
 
-        while left < right:
-            s[left], s[right] = s[right], s[left]
-            left += 1
-            right -= 1
+       
         
-        return s
